@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Counter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Calorie Counter</h1>
+            <div class="date-selector">
+                <button id="prevDay">&lt;</button>
+                <input type="date" id="currentDate">
+                <button id="nextDay">&gt;</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="daily-log">
+                <h2>Today's Meals</h2>
+
+                <div class="meal-section">
+                    <h3>Breakfast</h3>
+                    <div class="meal-input">
+                        <input type="text" id="breakfast-food" placeholder="Food name">
+                        <input type="number" id="breakfast-calories" placeholder="Calories" min="0">
+                        <button onclick="addMeal('breakfast')">Add</button>
+                    </div>
+                    <ul id="breakfast-list" class="meal-list"></ul>
+                    <div class="meal-total">Total: <span id="breakfast-total">0</span> cal</div>
+                </div>
+
+                <div class="meal-section">
+                    <h3>Lunch</h3>
+                    <div class="meal-input">
+                        <input type="text" id="lunch-food" placeholder="Food name">
+                        <input type="number" id="lunch-calories" placeholder="Calories" min="0">
+                        <button onclick="addMeal('lunch')">Add</button>
+                    </div>
+                    <ul id="lunch-list" class="meal-list"></ul>
+                    <div class="meal-total">Total: <span id="lunch-total">0</span> cal</div>
+                </div>
+
+                <div class="meal-section">
+                    <h3>Dinner</h3>
+                    <div class="meal-input">
+                        <input type="text" id="dinner-food" placeholder="Food name">
+                        <input type="number" id="dinner-calories" placeholder="Calories" min="0">
+                        <button onclick="addMeal('dinner')">Add</button>
+                    </div>
+                    <ul id="dinner-list" class="meal-list"></ul>
+                    <div class="meal-total">Total: <span id="dinner-total">0</span> cal</div>
+                </div>
+
+                <div class="daily-total">
+                    <h3>Daily Total: <span id="daily-total">0</span> calories</h3>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <h2>History</h2>
+                <div id="timeline-list"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
